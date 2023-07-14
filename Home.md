@@ -8,3 +8,7 @@ Institución  Educativa Fe y Alegria Aures
 1. Juan José Rivera Cortes:coordinador de grupo
 2. Samuel Castro Chavarria:Jefe de Plataforma 
 3. Wilmar Payares:Documentador
+4. Maicol Quintero:Documentador 2
+
+
+
