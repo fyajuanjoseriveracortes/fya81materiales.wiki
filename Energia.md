@@ -8,4 +8,9 @@ De las estimaciones recuperables para el mundo del carbón (reservas como el car
 # **Energía no convencional**
 Se refiere a este tipo de energía limitada para ser humano, ya que no son tan comunes, se requiere mas costo para su producción dentro de estas encontramos energia,nuclear,solar,eolica,quimica y otras.  
 
+1. Samuel Castro Chavarria.
+2. Juan jose Rivera.
+3. Maicol Quintero.
+4. Wilmar Payares.
+
 
