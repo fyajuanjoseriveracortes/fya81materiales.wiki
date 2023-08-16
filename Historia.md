@@ -9,5 +9,10 @@ En 1886 comenzó la exitosa y larga historia de Mercedes-Benz que ya tiene 132 a
 La etapa inicial en la historia del automóvil se inició con un motor de vapor. Alrededor de 1770, el inventor francés Nicolas-Joseph Cugnot creó un vehículo que aprovechaba la tecnología de la máquina de vapor, con un motor de dos cilindros verticales y 50 litros de desplazamiento.
 En la sociedad del antiguo Egipto se mantuvo como una unidad independiente en la fuerza militar del Rey. Se cree que los carros fueron utilizados por primera vez como arma en Egipto por los sos):​ en el siglo xvi a.c aunque la investigación de los materiales conservados durante mucho tiempo en el Museo Egipcio de la Plaza Tahrir ha revelado potencialmente la presencia de carros tan tempranos como el [Antiguo Reino de Egipto] (c. 
 Diseño
+# Línea de tiempo de la historia del automóvil
 
-
+# 1885. Benz inventa el primer automóvil con motor a combustión.
+# 1890. Se anuncia el prototipo de Peugeot tipo 2.
+# 1893. Se comercializa el Benz Victoria, primer automóvil de carreras.
+# 1898. Se construye el primer automóvil Renault.
+# 1900. Se inicia la comercialización de automóviles en Francia y en EE. UU.
